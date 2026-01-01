@@ -18,14 +18,15 @@ public interface Analysis extends Switch
     void caseTPublic(TPublic node);
     void caseTStatic(TStatic node);
     void caseTVoid(TVoid node);
-    void caseTMain(TMain node);
-    void caseTString(TString node);
-    void caseTInt(TInt node);
-    void caseTFloat(TFloat node);
     void caseTFor(TFor node);
+    void caseTDo(TDo node);
     void caseTWhile(TWhile node);
     void caseTIf(TIf node);
     void caseTElse(TElse node);
+    void caseTMain(TMain node);
+    void caseTInt(TInt node);
+    void caseTFloat(TFloat node);
+    void caseTString(TString node);
     void caseTAssign(TAssign node);
     void caseTCompare(TCompare node);
     void caseTPlus(TPlus node);
@@ -38,10 +39,13 @@ public interface Analysis extends Switch
     void caseTRBrace(TRBrace node);
     void caseTLBracket(TLBracket node);
     void caseTRBracket(TRBracket node);
-    void caseTComma(TComma node);
     void caseTSemi(TSemi node);
-    void caseTIdentifier(TIdentifier node);
-    void caseTNumber(TNumber node);
-    void caseTMisc(TMisc node);
+    void caseTColon(TColon node);
+    void caseTComma(TComma node);
+    void caseTIdent(TIdent node);
+    void caseTIntLiteral(TIntLiteral node);
+    void caseTFloatLiteral(TFloatLiteral node);
+    void caseTBlank(TBlank node);
+    void caseTUnknown(TUnknown node);
     void caseEOF(EOF node);
 }

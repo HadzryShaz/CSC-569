@@ -319,7 +319,6 @@ public class Lexer
                     case 16:
                         {
                             Token token = new16(
-                                getText(accept_length),
                                 start_line + 1,
                                 start_pos + 1);
                             pushBack(accept_length);
@@ -330,6 +329,7 @@ public class Lexer
                     case 17:
                         {
                             Token token = new17(
+                                getText(accept_length),
                                 start_line + 1,
                                 start_pos + 1);
                             pushBack(accept_length);
@@ -450,7 +450,6 @@ public class Lexer
                     case 29:
                         {
                             Token token = new29(
-                                getText(accept_length),
                                 start_line + 1,
                                 start_pos + 1);
                             pushBack(accept_length);
@@ -461,7 +460,6 @@ public class Lexer
                     case 30:
                         {
                             Token token = new30(
-                                getText(accept_length),
                                 start_line + 1,
                                 start_pos + 1);
                             pushBack(accept_length);
@@ -472,6 +470,50 @@ public class Lexer
                     case 31:
                         {
                             Token token = new31(
+                                getText(accept_length),
+                                start_line + 1,
+                                start_pos + 1);
+                            pushBack(accept_length);
+                            pos = accept_pos;
+                            line = accept_line;
+                            return token;
+                        }
+                    case 32:
+                        {
+                            Token token = new32(
+                                getText(accept_length),
+                                start_line + 1,
+                                start_pos + 1);
+                            pushBack(accept_length);
+                            pos = accept_pos;
+                            line = accept_line;
+                            return token;
+                        }
+                    case 33:
+                        {
+                            Token token = new33(
+                                getText(accept_length),
+                                start_line + 1,
+                                start_pos + 1);
+                            pushBack(accept_length);
+                            pos = accept_pos;
+                            line = accept_line;
+                            return token;
+                        }
+                    case 34:
+                        {
+                            Token token = new34(
+                                getText(accept_length),
+                                start_line + 1,
+                                start_pos + 1);
+                            pushBack(accept_length);
+                            pos = accept_pos;
+                            line = accept_line;
+                            return token;
+                        }
+                    case 35:
+                        {
+                            Token token = new35(
                                 getText(accept_length),
                                 start_line + 1,
                                 start_pos + 1);
@@ -509,31 +551,35 @@ public class Lexer
     Token new4(int line, int pos) { return new TPublic(line, pos); }
     Token new5(int line, int pos) { return new TStatic(line, pos); }
     Token new6(int line, int pos) { return new TVoid(line, pos); }
-    Token new7(int line, int pos) { return new TMain(line, pos); }
-    Token new8(int line, int pos) { return new TString(line, pos); }
-    Token new9(int line, int pos) { return new TInt(line, pos); }
-    Token new10(int line, int pos) { return new TFloat(line, pos); }
-    Token new11(int line, int pos) { return new TFor(line, pos); }
-    Token new12(int line, int pos) { return new TWhile(line, pos); }
-    Token new13(int line, int pos) { return new TIf(line, pos); }
-    Token new14(int line, int pos) { return new TElse(line, pos); }
-    Token new15(int line, int pos) { return new TAssign(line, pos); }
-    Token new16(String text, int line, int pos) { return new TCompare(text, line, pos); }
-    Token new17(int line, int pos) { return new TPlus(line, pos); }
-    Token new18(int line, int pos) { return new TMinus(line, pos); }
-    Token new19(int line, int pos) { return new TMult(line, pos); }
-    Token new20(int line, int pos) { return new TDiv(line, pos); }
-    Token new21(int line, int pos) { return new TLPar(line, pos); }
-    Token new22(int line, int pos) { return new TRPar(line, pos); }
-    Token new23(int line, int pos) { return new TLBrace(line, pos); }
-    Token new24(int line, int pos) { return new TRBrace(line, pos); }
-    Token new25(int line, int pos) { return new TLBracket(line, pos); }
-    Token new26(int line, int pos) { return new TRBracket(line, pos); }
-    Token new27(int line, int pos) { return new TComma(line, pos); }
+    Token new7(int line, int pos) { return new TFor(line, pos); }
+    Token new8(int line, int pos) { return new TDo(line, pos); }
+    Token new9(int line, int pos) { return new TWhile(line, pos); }
+    Token new10(int line, int pos) { return new TIf(line, pos); }
+    Token new11(int line, int pos) { return new TElse(line, pos); }
+    Token new12(int line, int pos) { return new TMain(line, pos); }
+    Token new13(int line, int pos) { return new TInt(line, pos); }
+    Token new14(int line, int pos) { return new TFloat(line, pos); }
+    Token new15(int line, int pos) { return new TString(line, pos); }
+    Token new16(int line, int pos) { return new TAssign(line, pos); }
+    Token new17(String text, int line, int pos) { return new TCompare(text, line, pos); }
+    Token new18(int line, int pos) { return new TPlus(line, pos); }
+    Token new19(int line, int pos) { return new TMinus(line, pos); }
+    Token new20(int line, int pos) { return new TMult(line, pos); }
+    Token new21(int line, int pos) { return new TDiv(line, pos); }
+    Token new22(int line, int pos) { return new TLPar(line, pos); }
+    Token new23(int line, int pos) { return new TRPar(line, pos); }
+    Token new24(int line, int pos) { return new TLBrace(line, pos); }
+    Token new25(int line, int pos) { return new TRBrace(line, pos); }
+    Token new26(int line, int pos) { return new TLBracket(line, pos); }
+    Token new27(int line, int pos) { return new TRBracket(line, pos); }
     Token new28(int line, int pos) { return new TSemi(line, pos); }
-    Token new29(String text, int line, int pos) { return new TIdentifier(text, line, pos); }
-    Token new30(String text, int line, int pos) { return new TNumber(text, line, pos); }
-    Token new31(String text, int line, int pos) { return new TMisc(text, line, pos); }
+    Token new29(int line, int pos) { return new TColon(line, pos); }
+    Token new30(int line, int pos) { return new TComma(line, pos); }
+    Token new31(String text, int line, int pos) { return new TIdent(text, line, pos); }
+    Token new32(String text, int line, int pos) { return new TIntLiteral(text, line, pos); }
+    Token new33(String text, int line, int pos) { return new TFloatLiteral(text, line, pos); }
+    Token new34(String text, int line, int pos) { return new TBlank(text, line, pos); }
+    Token new35(String text, int line, int pos) { return new TUnknown(text, line, pos); }
 
     private int getChar() throws IOException
     {
@@ -593,114 +639,118 @@ public class Lexer
     private static int[][][][] gotoTable;
 /*  {
         { // INITIAL
-            {{0, 8, 1}, {9, 9, 2}, {10, 10, 3}, {11, 12, 1}, {13, 13, 3}, {14, 31, 1}, {32, 32, 4}, {33, 33, 5}, {34, 39, 1}, {40, 40, 6}, {41, 41, 7}, {42, 42, 8}, {43, 43, 9}, {44, 44, 10}, {45, 45, 11}, {46, 46, 12}, {47, 47, 13}, {48, 57, 14}, {58, 58, 1}, {59, 59, 15}, {60, 60, 16}, {61, 61, 17}, {62, 62, 18}, {63, 64, 1}, {65, 82, 19}, {83, 83, 20}, {84, 90, 19}, {91, 91, 21}, {92, 92, 1}, {93, 93, 22}, {94, 96, 1}, {97, 98, 23}, {99, 99, 24}, {100, 100, 23}, {101, 101, 25}, {102, 102, 26}, {103, 104, 23}, {105, 105, 27}, {106, 108, 23}, {109, 109, 28}, {110, 111, 23}, {112, 112, 29}, {113, 114, 23}, {115, 115, 30}, {116, 117, 23}, {118, 118, 31}, {119, 119, 32}, {120, 122, 23}, {123, 123, 33}, {124, 124, 1}, {125, 125, 34}, {126, 65535, 1}, },
+            {{0, 8, 1}, {9, 9, 2}, {10, 10, 3}, {11, 12, 1}, {13, 13, 4}, {14, 31, 1}, {32, 32, 5}, {33, 33, 6}, {34, 35, 1}, {36, 36, 7}, {37, 39, 1}, {40, 40, 8}, {41, 41, 9}, {42, 42, 10}, {43, 43, 11}, {44, 44, 12}, {45, 45, 13}, {46, 46, 14}, {47, 47, 15}, {48, 57, 16}, {58, 58, 17}, {59, 59, 18}, {60, 60, 19}, {61, 61, 20}, {62, 62, 21}, {63, 64, 1}, {65, 90, 22}, {91, 91, 23}, {92, 92, 24}, {93, 93, 25}, {94, 94, 1}, {95, 95, 26}, {96, 96, 1}, {97, 122, 27}, {123, 123, 28}, {124, 124, 1}, {125, 125, 29}, {126, 12353, 1}, {12354, 12354, 30}, {12355, 12366, 1}, {12367, 12367, 31}, {12368, 12370, 1}, {12371, 12371, 32}, {12372, 12375, 1}, {12376, 12376, 33}, {12377, 12378, 1}, {12379, 12379, 34}, {12380, 12404, 1}, {12405, 12405, 35}, {12406, 12410, 1}, {12411, 12411, 36}, {12412, 12415, 1}, {12416, 12416, 37}, {12417, 12417, 38}, {12418, 12418, 39}, {12419, 65535, 1}, },
             {},
             {},
+            {{10, 10, 40}, {32, 32, 41}, {92, 92, 42}, },
             {},
-            {},
-            {{61, 61, 35}, },
-            {},
-            {},
-            {},
-            {},
-            {},
-            {},
-            {{48, 57, 36}, },
-            {{42, 42, 37}, {47, 47, 38}, },
-            {{46, 46, 39}, {48, 57, 40}, {69, 69, 41}, {101, 101, 41}, },
-            {},
-            {{61, 61, 42}, },
+            {{10, 92, -5}, },
             {{61, 61, 43}, },
-            {{61, 61, 44}, },
-            {{48, 57, 45}, {65, 90, 46}, {95, 95, 47}, {97, 122, 48}, },
-            {{48, 95, -21}, {97, 115, 48}, {116, 116, 49}, {117, 122, 48}, },
-            {},
-            {},
-            {{48, 122, -21}, },
-            {{48, 95, -21}, {97, 107, 48}, {108, 108, 50}, {109, 122, 48}, },
-            {{48, 107, -26}, {108, 108, 51}, {109, 122, 48}, },
-            {{48, 107, -26}, {108, 108, 52}, {109, 110, 48}, {111, 111, 53}, {112, 122, 48}, },
-            {{48, 95, -21}, {97, 101, 48}, {102, 102, 54}, {103, 109, 48}, {110, 110, 55}, {111, 122, 48}, },
-            {{48, 95, -21}, {97, 97, 56}, {98, 122, 48}, },
-            {{48, 95, -21}, {97, 116, 48}, {117, 117, 57}, {118, 122, 48}, },
-            {{48, 115, -22}, {116, 116, 58}, {117, 122, 48}, },
-            {{48, 95, -21}, {97, 110, 48}, {111, 111, 59}, {112, 122, 48}, },
-            {{48, 95, -21}, {97, 103, 48}, {104, 104, 60}, {105, 122, 48}, },
+            {{36, 36, 44}, {48, 57, 45}, {65, 90, 46}, {95, 95, 47}, {97, 122, 48}, },
             {},
             {},
             {},
-            {{48, 57, 36}, {69, 101, -16}, },
-            {{0, 41, 61}, {42, 42, 62}, {43, 65535, 61}, },
-            {{0, 9, 63}, {10, 10, 64}, {11, 12, 63}, {13, 13, 64}, {14, 65535, 63}, },
-            {{48, 57, 65}, {69, 101, -16}, },
-            {{46, 101, -16}, },
-            {{43, 43, 66}, {45, 45, 66}, {48, 57, 67}, },
+            {},
+            {},
+            {{46, 46, 49}, {48, 57, 50}, },
+            {{48, 57, 51}, },
+            {{42, 42, 52}, {47, 47, 53}, },
+            {{46, 46, 54}, {48, 57, 50}, },
+            {},
+            {},
+            {{61, 61, 55}, },
+            {{61, 61, 56}, },
+            {{61, 61, 57}, },
+            {{36, 122, -9}, },
+            {},
+            {{110, 110, 58}, {116, 116, 59}, },
+            {},
+            {{36, 122, -9}, },
+            {{36, 122, -9}, },
+            {},
+            {},
+            {{12356, 12356, 60}, },
+            {{12425, 12425, 61}, {12426, 12426, 62}, },
+            {{12358, 12358, 63}, },
+            {{12387, 12387, 64}, },
+            {{12356, 12356, 65}, },
+            {{12393, 12393, 66}, },
+            {{12363, 12363, 67}, },
+            {{12371, 12371, 68}, },
+            {{12356, 12356, 69}, },
+            {{12375, 12375, 70}, {12376, 12376, 71}, },
+            {{10, 92, -5}, },
+            {{10, 92, -5}, },
+            {{110, 116, -26}, },
+            {},
+            {{36, 122, -9}, },
+            {{36, 122, -9}, },
+            {{36, 122, -9}, },
+            {{36, 122, -9}, },
+            {{36, 122, -9}, },
+            {{48, 57, 51}, },
+            {{46, 57, -18}, },
+            {{48, 57, 51}, {69, 69, 72}, {70, 70, 73}, {101, 101, 72}, {102, 102, 74}, },
+            {{0, 41, 75}, {42, 42, 76}, {43, 65535, 75}, },
+            {{0, 9, 77}, {10, 10, 78}, {11, 12, 77}, {13, 13, 78}, {14, 65535, 77}, },
+            {{48, 57, 79}, {69, 102, -53}, },
             {},
             {},
             {},
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 95, -21}, {97, 113, 48}, {114, 114, 68}, {115, 122, 48}, },
-            {{48, 95, -21}, {97, 97, 69}, {98, 122, 48}, },
-            {{48, 95, -21}, {97, 114, 48}, {115, 115, 70}, {116, 122, 48}, },
-            {{48, 110, -33}, {111, 111, 71}, {112, 122, 48}, },
-            {{48, 113, -51}, {114, 114, 72}, {115, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 115, -22}, {116, 116, 73}, {117, 122, 48}, },
-            {{48, 95, -21}, {97, 104, 48}, {105, 105, 74}, {106, 122, 48}, },
-            {{48, 95, -21}, {97, 97, 48}, {98, 98, 75}, {99, 122, 48}, },
-            {{48, 95, -21}, {97, 97, 76}, {98, 122, 48}, },
-            {{48, 104, -58}, {105, 105, 77}, {106, 122, 48}, },
-            {{48, 104, -58}, {105, 105, 78}, {106, 122, 48}, },
-            {{0, 65535, -39}, },
-            {{0, 41, 79}, {43, 46, 79}, {47, 47, 80}, {48, 65535, 79}, },
-            {{0, 65535, -40}, },
+            {{10, 92, -5}, },
+            {{10, 92, -5}, },
+            {{12384, 12384, 80}, },
+            {{12377, 12377, 81}, },
+            {{12363, 12363, 82}, },
+            {{12363, 12363, 83}, },
+            {{12371, 12371, 84}, },
+            {{12377, 12377, 85}, {12390, 12390, 86}, },
+            {{12358, 12358, 87}, },
+            {{12395, 12395, 88}, },
+            {{12358, 12358, 89}, },
+            {{12435, 12435, 90}, },
             {},
-            {{48, 101, -41}, },
-            {{48, 57, 67}, },
-            {{48, 57, 67}, },
-            {{48, 104, -58}, {105, 105, 81}, {106, 122, 48}, },
-            {{48, 114, -53}, {115, 115, 82}, {116, 122, 48}, },
-            {{48, 95, -21}, {97, 100, 48}, {101, 101, 83}, {102, 122, 48}, },
-            {{48, 95, -21}, {97, 97, 84}, {98, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 95, -21}, {97, 109, 48}, {110, 110, 85}, {111, 122, 48}, },
-            {{48, 107, -26}, {108, 108, 86}, {109, 122, 48}, },
-            {{48, 115, -22}, {116, 116, 87}, {117, 122, 48}, },
-            {{48, 95, -21}, {97, 99, 48}, {100, 100, 88}, {101, 122, 48}, },
-            {{48, 107, -26}, {108, 108, 89}, {109, 122, 48}, },
-            {{0, 41, 90}, {42, 42, 91}, {43, 65535, 90}, },
+            {{12428, 12428, 91}, },
+            {{43, 43, 92}, {45, 45, 92}, {48, 57, 93}, },
             {},
-            {{48, 109, -76}, {110, 110, 92}, {111, 122, 48}, },
-            {{48, 114, -53}, {115, 115, 93}, {116, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 115, -22}, {116, 116, 94}, {117, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 104, -58}, {105, 105, 95}, {106, 122, 48}, },
-            {{48, 104, -58}, {105, 105, 96}, {106, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 100, -72}, {101, 101, 97}, {102, 122, 48}, },
-            {{0, 65535, -81}, },
-            {{0, 41, 79}, {42, 42, 91}, {43, 65535, -64}, },
-            {{48, 95, -21}, {97, 102, 48}, {103, 103, 98}, {104, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 95, -21}, {97, 98, 48}, {99, 99, 99}, {100, 122, 48}, },
-            {{48, 98, -97}, {99, 99, 100}, {100, 122, 48}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
-            {{48, 122, -21}, },
+            {},
+            {{0, 65535, -54}, },
+            {{0, 41, 94}, {43, 46, 94}, {47, 47, 95}, {48, 65535, 94}, },
+            {{0, 65535, -55}, },
+            {},
+            {{48, 102, -56}, },
+            {},
+            {},
+            {{12360, 12360, 96}, },
+            {{12356, 12356, 97}, },
+            {{12358, 12358, 98}, },
+            {{12358, 12358, 99}, },
+            {{12365, 12365, 100}, },
+            {},
+            {},
+            {},
+            {},
+            {{12388, 12388, 101}, },
+            {{48, 57, 93}, },
+            {{48, 57, 93}, {70, 70, 73}, {102, 102, 74}, },
+            {{0, 41, 102}, {42, 42, 103}, {43, 65535, 102}, },
+            {},
+            {{12375, 12375, 104}, },
+            {},
+            {},
+            {},
+            {},
+            {},
+            {{0, 65535, -96}, },
+            {{0, 65535, -78}, },
+            {},
         }
     };*/
 
     private static int[][] accept;
 /*  {
         // INITIAL
-        {-1, 31, 2, 2, 2, 31, 21, 22, 19, 17, 27, 18, 31, 20, 30, 28, 16, 15, 16, 29, 29, 25, 26, 29, 29, 29, 29, 29, 29, 29, 29, 29, 29, 23, 24, 16, 30, -1, -1, 30, 30, -1, 16, 16, 16, 29, 29, 29, 29, 29, 29, 29, 29, 29, 13, 29, 29, 29, 29, 29, 29, -1, -1, -1, 0, 30, -1, 30, 29, 29, 29, 29, 11, 9, 29, 29, 29, 29, 29, -1, 1, 29, 29, 14, 29, 7, 29, 29, 6, 29, -1, -1, 29, 3, 10, 29, 29, 12, 8, 4, 5, },
+        {-1, 35, 2, 2, 2, 2, 35, 31, 22, 23, 20, 18, 30, 19, 35, 21, 32, 29, 28, 17, 16, 17, 31, 26, 35, 27, 31, 31, 24, 25, 35, 35, 35, 35, 35, 35, 35, 35, 35, 35, 34, 34, -1, 17, 31, 31, 31, 31, 31, -1, 32, 33, -1, -1, 33, 17, 17, 17, 34, 34, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 10, -1, -1, 33, 33, -1, -1, -1, 0, 33, 9, 3, -1, -1, -1, -1, -1, 14, 11, 6, 12, -1, -1, 33, -1, 1, -1, 4, 8, 13, 5, 15, -1, -1, 7, },
 
     };*/
 

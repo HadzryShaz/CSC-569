@@ -99,27 +99,12 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
-    public void caseTMain(TMain node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTString(TString node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTInt(TInt node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTFloat(TFloat node)
-    {
-        defaultCase(node);
-    }
-
     public void caseTFor(TFor node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTDo(TDo node)
     {
         defaultCase(node);
     }
@@ -135,6 +120,26 @@ public class AnalysisAdapter implements Analysis
     }
 
     public void caseTElse(TElse node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTMain(TMain node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTInt(TInt node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTFloat(TFloat node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTString(TString node)
     {
         defaultCase(node);
     }
@@ -199,27 +204,42 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
-    public void caseTComma(TComma node)
-    {
-        defaultCase(node);
-    }
-
     public void caseTSemi(TSemi node)
     {
         defaultCase(node);
     }
 
-    public void caseTIdentifier(TIdentifier node)
+    public void caseTColon(TColon node)
     {
         defaultCase(node);
     }
 
-    public void caseTNumber(TNumber node)
+    public void caseTComma(TComma node)
     {
         defaultCase(node);
     }
 
-    public void caseTMisc(TMisc node)
+    public void caseTIdent(TIdent node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTIntLiteral(TIntLiteral node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTFloatLiteral(TFloatLiteral node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTBlank(TBlank node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTUnknown(TUnknown node)
     {
         defaultCase(node);
     }

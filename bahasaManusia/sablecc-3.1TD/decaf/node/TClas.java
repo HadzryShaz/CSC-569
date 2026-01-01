@@ -8,12 +8,12 @@ public final class TClas extends Token
 {
     public TClas()
     {
-        super.setText("class");
+        super.setText("くらす");
     }
 
     public TClas(int line, int pos)
     {
-        super.setText("class");
+        super.setText("くらす");
         setLine(line);
         setPos(pos);
     }

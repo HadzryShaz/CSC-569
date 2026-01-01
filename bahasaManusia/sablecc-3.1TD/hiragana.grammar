@@ -1,0 +1,66 @@
+Package decaf;
+
+Helpers
+    digit = ['0'..'9'] ;
+    letter = ['a'..'z'] | ['A'..'Z'] ;
+    digits = digit+ ;
+    exp = ['e' + 'E'] ['+' + '-']? digits;
+    newline = [10 + 13] ;
+    non_star = [[0..0xffff] - '*'] ;
+    non_slash = [[0..0xffff] - '/'] ;
+    non_star_slash = [[0..0xffff] - ['*' + '/']];
+
+Tokens
+    // ignore unnecessary token
+    comment1 = '//' [[0..0xffff]-newline]* newline ;
+    comment2 = '/*' non_star* '*' (non_star_slash non_star* '*')* '/' ;
+    space = ' ' | 9 | newline ;
+
+    // keywords (Japanese Hiragana only)
+    clas = 'くらす';
+    public = 'こうかい';
+    static = 'せいてき';
+    void = 'むこう';
+    for = 'くりかえし';
+    do = 'じっこう';
+    while = 'あいだ';
+    if = 'もし';
+    else = 'ほかに';
+    main = 'めいん';
+
+    // data types
+    int = 'せいすう';
+    float = 'ふどう';
+    string = 'もじれつ';
+
+    // operator
+    assign = '=' ;
+    compare = '==' | '<' | '>' | '<=' | '>=' | '!=' ;
+    plus = '+' ;
+    minus = '-' ;
+    mult = '*' ;
+    div = '/' ;
+
+    // separator
+    l_par = '(' ;
+    r_par = ')' ;
+    l_brace = '{' ;
+    r_brace = '}' ;
+    l_bracket = '[' ;
+    r_bracket = ']' ;
+    semi = ';' ;
+    colon = ':' ;
+    comma = ',' ;
+
+    // identifier
+    ident = (letter | '$' | '_') (letter | digit | '_' | '$')* ;
+
+    // literals
+    int_literal = '-'? digits ;
+    float_literal = '-'? (digits '.' digits? | '.' digits) exp? ('f' | 'F')? ;
+
+    // blank/space
+    blank = (' ' | '\t' | 10 | '\n')+ ;
+
+    // unknown tokens
+    unknown = [0..0xffff] ;
