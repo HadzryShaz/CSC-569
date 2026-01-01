@@ -17,18 +17,19 @@ Tokens
   comment1 = '//' [[0..0xffff]-newline]* newline ;
   comment2 = '/*' non_star* '*'  (non_star_slash non_star* '*'+)* '/' ;
   space = ' ' | 9 | newline ; // 9 = tab
-  clas = 'class' ; 				// key words (reserved)
-  public = 'public' ;
-  static = 'static' ;
-  void = 'void' ;
-  main = 'main' ;
-  string = 'String' ;
-  int = 'int' ;
-  float = 'float' ;
-  for = 'for' ;
-  while = 'while' ;
-  if = 'if' ;
-  else = 'else' ;  
+  clas = 'صنف' ;                // class
+  public = 'عام' ;              // public
+  static = 'ثابت' ;             // static
+  void = 'فارغ' ;               // void
+  main = 'رئيسي' ;              // main
+  string = 'نص' ;               // String
+  int = 'صحيح' ;                // int
+  float = 'عشري' ;              // float
+  for = 'لأجل' ;                // for
+  while = 'طالما' ;             // while
+  do = 'افعل' ;                 // do 
+  if = 'إذا' ;                  // if
+  else = 'وإلا' ;               // else
   assign = '=' ;
   compare = '==' | '<' | '>' | '<=' | '>=' | '!=' ;
   plus = '+' ;
