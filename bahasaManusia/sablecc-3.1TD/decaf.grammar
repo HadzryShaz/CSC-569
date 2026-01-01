@@ -17,18 +17,19 @@ Tokens
   comment1 = '//' [[0..0xffff]-newline]* newline ;
   comment2 = '/*' non_star* '*'  (non_star_slash non_star* '*'+)* '/' ;
   space = ' ' | 9 | newline ; // 9 = tab
-  clas = 'class' ; 				// key words (reserved)
-  public = 'public' ;
-  static = 'static' ;
-  void = 'void' ;
-  main = 'main' ;
-  string = 'String' ;
-  int = 'int' ;
-  float = 'float' ;
-  for = 'for' ;
-  while = 'while' ;
-  if = 'if' ;
-  else = 'else' ;  
+  clas = 'класс' ;              // class
+  public = 'общий' ;            // public
+  static = 'статичный' ;        // static
+  void = 'пусто' ;              // void
+  main = 'главный' ;            // main
+  string = 'Строка' ;           // String
+  int = 'целое' ;               // int
+  float = 'дробное' ;           // float
+  for = 'для' ;                 // for
+  while = 'пока' ;              // while
+  do = 'делать' ;               // do (Required for DoWhileStmt)
+  if = 'если' ;                 // if
+  else = 'иначе' ;              // else
   assign = '=' ;
   compare = '==' | '<' | '>' | '<=' | '>=' | '!=' ;
   plus = '+' ;
