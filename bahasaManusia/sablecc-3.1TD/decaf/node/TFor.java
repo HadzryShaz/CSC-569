@@ -8,12 +8,12 @@ public final class TFor extends Token
 {
     public TFor()
     {
-        super.setText("for");
+        super.setText("untuk");
     }
 
     public TFor(int line, int pos)
     {
-        super.setText("for");
+        super.setText("untuk");
         setLine(line);
         setPos(pos);
     }

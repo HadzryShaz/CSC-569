@@ -8,12 +8,12 @@ public final class TInt extends Token
 {
     public TInt()
     {
-        super.setText("int");
+        super.setText("nombor_bulat");
     }
 
     public TInt(int line, int pos)
     {
-        super.setText("int");
+        super.setText("nombor_bulat");
         setLine(line);
         setPos(pos);
     }

@@ -24,6 +24,7 @@ public interface Analysis extends Switch
     void caseTFloat(TFloat node);
     void caseTFor(TFor node);
     void caseTWhile(TWhile node);
+    void caseTDo(TDo node);
     void caseTIf(TIf node);
     void caseTElse(TElse node);
     void caseTAssign(TAssign node);

@@ -8,12 +8,12 @@ public final class TFloat extends Token
 {
     public TFloat()
     {
-        super.setText("float");
+        super.setText("perpuluhan");
     }
 
     public TFloat(int line, int pos)
     {
-        super.setText("float");
+        super.setText("perpuluhan");
         setLine(line);
         setPos(pos);
     }

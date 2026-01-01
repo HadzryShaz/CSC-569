@@ -8,12 +8,12 @@ public final class TWhile extends Token
 {
     public TWhile()
     {
-        super.setText("while");
+        super.setText("selagi");
     }
 
     public TWhile(int line, int pos)
     {
-        super.setText("while");
+        super.setText("selagi");
         setLine(line);
         setPos(pos);
     }

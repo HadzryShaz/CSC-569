@@ -8,12 +8,12 @@ public final class TElse extends Token
 {
     public TElse()
     {
-        super.setText("else");
+        super.setText("kalau_tidak");
     }
 
     public TElse(int line, int pos)
     {
-        super.setText("else");
+        super.setText("kalau_tidak");
         setLine(line);
         setPos(pos);
     }

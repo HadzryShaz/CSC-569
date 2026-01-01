@@ -76,7 +76,7 @@ public static final int
     STRING =            283,
     COMMA =         284,
     CLASS =         285,
-    MISC =       286;
+    MISC =       286,
     DO = 287;
 
 
