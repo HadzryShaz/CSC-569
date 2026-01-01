@@ -8,12 +8,12 @@ public final class TVoid extends Token
 {
     public TVoid()
     {
-        super.setText("void");
+        super.setText("пусто");
     }
 
     public TVoid(int line, int pos)
     {
-        super.setText("void");
+        super.setText("пусто");
         setLine(line);
         setPos(pos);
     }
