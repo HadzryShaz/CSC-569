@@ -8,12 +8,12 @@ public final class TString extends Token
 {
     public TString()
     {
-        super.setText("String");
+        super.setText("نص");
     }
 
     public TString(int line, int pos)
     {
-        super.setText("String");
+        super.setText("نص");
         setLine(line);
         setPos(pos);
     }

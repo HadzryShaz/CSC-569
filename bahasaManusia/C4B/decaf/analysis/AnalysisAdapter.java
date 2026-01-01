@@ -129,6 +129,11 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
+    public void caseTDo(TDo node)
+    {
+        defaultCase(node);
+    }
+
     public void caseTIf(TIf node)
     {
         defaultCase(node);

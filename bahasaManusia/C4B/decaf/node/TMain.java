@@ -8,12 +8,12 @@ public final class TMain extends Token
 {
     public TMain()
     {
-        super.setText("main");
+        super.setText("رئيسي");
     }
 
     public TMain(int line, int pos)
     {
-        super.setText("main");
+        super.setText("رئيسي");
         setLine(line);
         setPos(pos);
     }
