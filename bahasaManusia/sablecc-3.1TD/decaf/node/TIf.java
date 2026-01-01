@@ -8,12 +8,12 @@ public final class TIf extends Token
 {
     public TIf()
     {
-        super.setText("もし");
+        super.setText("если");
     }
 
     public TIf(int line, int pos)
     {
-        super.setText("もし");
+        super.setText("если");
         setLine(line);
         setPos(pos);
     }

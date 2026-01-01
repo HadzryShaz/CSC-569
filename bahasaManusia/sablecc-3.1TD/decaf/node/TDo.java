@@ -8,12 +8,12 @@ public final class TDo extends Token
 {
     public TDo()
     {
-        super.setText("じっこう");
+        super.setText("делать");
     }
 
     public TDo(int line, int pos)
     {
-        super.setText("じっこう");
+        super.setText("делать");
         setLine(line);
         setPos(pos);
     }

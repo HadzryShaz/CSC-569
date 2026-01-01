@@ -8,12 +8,12 @@ public final class TStatic extends Token
 {
     public TStatic()
     {
-        super.setText("せいてき");
+        super.setText("статичный");
     }
 
     public TStatic(int line, int pos)
     {
-        super.setText("せいてき");
+        super.setText("статичный");
         setLine(line);
         setPos(pos);
     }

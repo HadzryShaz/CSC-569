@@ -99,32 +99,12 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
-    public void caseTFor(TFor node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTDo(TDo node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTWhile(TWhile node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTIf(TIf node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTElse(TElse node)
-    {
-        defaultCase(node);
-    }
-
     public void caseTMain(TMain node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTString(TString node)
     {
         defaultCase(node);
     }
@@ -139,7 +119,27 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
-    public void caseTString(TString node)
+    public void caseTFor(TFor node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTWhile(TWhile node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTDo(TDo node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTIf(TIf node)
+    {
+        defaultCase(node);
+    }
+
+    public void caseTElse(TElse node)
     {
         defaultCase(node);
     }
@@ -204,42 +204,27 @@ public class AnalysisAdapter implements Analysis
         defaultCase(node);
     }
 
-    public void caseTSemi(TSemi node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTColon(TColon node)
-    {
-        defaultCase(node);
-    }
-
     public void caseTComma(TComma node)
     {
         defaultCase(node);
     }
 
-    public void caseTIdent(TIdent node)
+    public void caseTSemi(TSemi node)
     {
         defaultCase(node);
     }
 
-    public void caseTIntLiteral(TIntLiteral node)
+    public void caseTIdentifier(TIdentifier node)
     {
         defaultCase(node);
     }
 
-    public void caseTFloatLiteral(TFloatLiteral node)
+    public void caseTNumber(TNumber node)
     {
         defaultCase(node);
     }
 
-    public void caseTBlank(TBlank node)
-    {
-        defaultCase(node);
-    }
-
-    public void caseTUnknown(TUnknown node)
+    public void caseTMisc(TMisc node)
     {
         defaultCase(node);
     }

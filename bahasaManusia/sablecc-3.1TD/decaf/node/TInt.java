@@ -8,12 +8,12 @@ public final class TInt extends Token
 {
     public TInt()
     {
-        super.setText("せいすう");
+        super.setText("целое");
     }
 
     public TInt(int line, int pos)
     {
-        super.setText("せいすう");
+        super.setText("целое");
         setLine(line);
         setPos(pos);
     }

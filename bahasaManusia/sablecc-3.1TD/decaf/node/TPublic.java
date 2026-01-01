@@ -8,12 +8,12 @@ public final class TPublic extends Token
 {
     public TPublic()
     {
-        super.setText("こうかい");
+        super.setText("общий");
     }
 
     public TPublic(int line, int pos)
     {
-        super.setText("こうかい");
+        super.setText("общий");
         setLine(line);
         setPos(pos);
     }
