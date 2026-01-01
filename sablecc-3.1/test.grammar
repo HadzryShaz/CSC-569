@@ -1,0 +1,21 @@
+package test;
+
+// Helpers
+num        = ['0'..'9']+;
+latin      = ['a'..'z'] | ['A'..'Z'];
+hiragana   = [\u3040-\u309F];
+katakana   = [\u30A0-\u30FF];
+kanji      = [\u4E00-\u9FFF];
+
+letter     = latin | hiragana | katakana | kanji;
+
+// Tokens
+number     = num;
+ident      = letter (letter | num)*;
+
+arith_op   = ['+' '-' '*' '/'];
+rel_op     = ['<' '>' '=' '!']+;
+paren      = ['(' ')'];
+
+blank      = (' ' | '\t' | '\n' | '\r')+;
+unknown    = [\u0000-\uFFFF];
